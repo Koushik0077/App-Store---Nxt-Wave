@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.app-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #ffffff;
+  margin: 10px;
+  padding: 10px;
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  text-align: center;
+}
+.img-item {
+  height: 100px;
+  width: 100px;
+  align-self: center;
+}
+.h1-align {
+  font-size: 20px;
+  font-family: Bree Serif;
+}
